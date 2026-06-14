@@ -1,0 +1,165 @@
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: #1e1e2e;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 4px;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.toolItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  color: #cdd6f4;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.toolItem:hover {
+  background: #313244;
+  color: #cba6f7;
+}
+
+.active {
+  background: #cba6f7;
+  color: #1e1e2e;
+}
+
+.divider {
+  width: 1px;
+  height: 28px;
+  background: #45475a;
+  margin: 0 4px;
+}
+
+.status {
+  margin-left: 12px;
+  font-size: 13px;
+  color: #a6e3a1;
+  font-family: sans-serif;
+}
+
+.boardName {
+  margin-left: 12px;
+  font-size: 12px;
+  color: #6c7086;
+  font-family: sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+
+/* ── Modal ── */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal {
+  background: #1e1e2e;
+  border: 1px solid #45475a;
+  border-radius: 12px;
+  padding: 24px;
+  width: 420px;
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modalTitle {
+  color: #cdd6f4;
+  font-size: 18px;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.empty {
+  color: #6c7086;
+  font-family: sans-serif;
+  font-size: 14px;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.boardList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.boardItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #313244;
+  cursor: pointer;
+  transition: background 0.15s;
+  color: #cdd6f4;
+  font-family: sans-serif;
+}
+
+.boardItem:hover {
+  background: #45475a;
+}
+
+.meta {
+  display: block;
+  font-size: 11px;
+  color: #6c7086;
+  margin-top: 2px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: #f38ba8;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.deleteBtn:hover {
+  background: rgba(243,139,168,0.15);
+}
+
+.closeBtn {
+  background: #313244;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  align-self: flex-end;
+  font-family: sans-serif;
+}
+
+.closeBtn:hover {
+  background: #45475a;
+}
